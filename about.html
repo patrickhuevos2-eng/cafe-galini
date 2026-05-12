@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>About - Cafe Galini</title>
+	<meta charset="UTF-8">
+	<meta name="author" content="Patrick Joseph L. Huevos">
+	<meta name="description" content="About Cafe Galini">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap">
+	<script src="nav.js" defer></script>
+</head>
+<!--bootstrap reference for message us from-->
+<!--https://bootstrapexamples.com/@zobaidul-kaziex/contact-us-page-with-google-maps-and-form-validation-->
+<body class="about-page">
+	<nav class="navigation">
+		<div class="nav-container">
+			<div class="nav-logo">
+				<img src="images/logo.png" alt="Cafe Galini Logo">	
+				<h2 class="logo">Cafe Galini</h2>
+			</div>
+			<button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="menu.html">Menu</a></li>
+			
+				<li><a class="active contact-btn" href="about.html">Contact Us</a></li>
+			</ul>
+		</div>
+	</nav> 
+
+	<main>
+		
+		<section class="contact-section grid-two">
+			<div>
+				<section class="menu-main">
+					<h1>Message Us</h1>
+					<p class="description">Got feedback? Send us a message, we’d love to hear from you.</p>
+				</section>
+				<form action="mailto:info@cafegalini.com" method="post" enctype="text/plain">
+					<label for="fname">First name:</label>
+
+					<br>
+
+					<input type="text" id="fname" name="fname" placeholder="First name">
+
+					<br>
+
+					<label for="lname">Last name:</label>
+
+					<br>
+
+					<input type="text" id="lname" name="lname" placeholder="Last name">
+					
+					<br>
+
+					<div class="anonymous-option">
+						<input type="checkbox" id="anonymous" name="anonymous">
+						<label for="anonymous">Send anonymously</label>
+					</div>
+					
+					<br>
+					
+					<label for="email">Email:</label>
+
+					<br>
+
+					<input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+					<br>
+
+					<label for="message">Message:</label>
+
+					<br>
+
+					<textarea id="message" name="message" rows="6" placeholder="Write your message here" required></textarea>
+					
+					<br>
+
+					<input type="submit" value="Submit">
+				</form>
+
+			</div>
+			<div class="about-image-wrap">
+				<iframe class="contact-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6306.103798571258!2d175.27709447575597!3d-37.78882347198181!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d6d18a57fa16281%3A0x72b05e2e8812d179!2sWintec%20Hamilton%20City%20Campus!5e0!3m2!1sen!2snz!4v1775718056808!5m2!1sen!2snz" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+			</div>
+		</section>
+
+		<section class="about-feedback">
+			<h2 class="subheading">Customer Feedback</h2>
+			<div class="about-feedback-grid">
+				<article class="about-feedback-card">
+					<p>“Great customer service and yummy food. had one of the best experiences here.”</p>
+					<div class="review"><img src="images/logo2.png" alt="Customer avatar"><div><strong>John white</strong><span>Regular customer</span></div></div>
+				</article>
+				<article class="about-feedback-card">
+					<p>“Good quality food. nice and relaxing vibes inside the store”</p>
+					<div class="review"><img src="images/logo2.png" alt="Customer avatar"><div><strong>Zoe Richardson</strong><span>First time customer</span></div></div>
+				</article>
+				<article class="about-feedback-card">
+					<p>“My friends and I come here on weekends and it’s always a good time.”</p>
+					<div class="review"><img src="images/logo2.png" alt="Customer avatar"><div><strong>Ethan Brooks</strong><span>Weekend customer</span></div></div>
+				</article>
+				<article class="about-feedback-card">
+					<p>“nice food”</p>
+					<div class="review"><img src="images/logo2.png" alt="Customer avatar"><div><strong>Mia Collins</strong><span>Regular customer</span></div></div>
+				</article>
+				<article class="about-feedback-card">
+					<p>“so yummy”</p>
+					<div class="review"><img src="images/logo2.png" alt="Customer avatar"><div><strong>Liam Carter</strong><span>Regular customer</span></div></div>
+				</article>
+				<article class="about-feedback-card">
+					<p>“Nice atmosphere, food was really good.”</p>
+					<div class="review"><img src="images/logo2.png" alt="Customer avatar"><div><strong>Ava Thompson</strong><span>Regular customer</span></div></div>
+				</article>
+				<article class="about-feedback-card">
+					<p>“Loved the drinks, will come back!”</p>
+					<div class="review"><img src="images/logo2.png" alt="Customer avatar"><div><strong>Noah Bennett</strong><span>Weekend customer</span></div></div>
+				</article>
+				<article class="about-feedback-card">
+					<p>“Perfect spot to relax and enjoy coffee!”</p>
+					<div class="review"><img src="images/logo2.png" alt="Customer avatar"><div><strong>Isla Morgan</strong><span>First time customer</span></div></div>
+				</article>
+				<article class="about-feedback-card">
+					<p>“Loved the desserts!”</p>
+					<div class="review"><img src="images/logo2.png" alt="Customer avatar"><div><strong>Isla Morgan</strong><span>Weekend customer</span></div></div>
+				</article>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="footer-content">
+			<div>
+				<h4>Galini Cafe</h4>
+				<p>A welcoming spot to unwind, enjoy delicious coffee, and savor sweet treats in a cozy atmosphere.</p>
+			</div>
+			<div>
+				<h4>Explore</h4>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="menu.html">Menu</a></li>
+					<li><a href="gallery.html">Gallery</a></li>
+					<li><a href="about.html">Contact Us</a></li>
+				</ul>
+			</div>
+			<div>
+				<h4>Opening Hours</h4>
+				<p>Mon-Fri: 9am - 5pm</p>
+				<p>Saturday: 10am - 4pm</p>
+				<p>Sunday: Closed</p>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<p>© 2026 Cafe Galini. All rights reserved.</p>
+		</div>
+	</footer>
+</body>
+</html>
